@@ -12,7 +12,7 @@ To help users with PyFolding we have produced a number of youtube tutorials (see
 
 [![Tutorial 2](https://img.youtube.com/vi/a6MFtfjzSGA/0.jpg)](https://www.youtube.com/watch?v=a6MFtfjzSGA)
 
-3. PyFolding Data Format & use within Jupiter Notebooks:
+3. PyFolding Data Format & use within Jupyter Notebooks:
 
 [![Tutorial 3](https://img.youtube.com/vi/u2KJ_In3DU8/0.jpg)](https://www.youtube.com/watch?v=u2KJ_In3DU8)
 
