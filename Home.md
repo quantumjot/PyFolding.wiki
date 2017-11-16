@@ -31,7 +31,7 @@ To help users with PyFolding we have produced a number of youtube tutorials (see
 
 6. Tutorial 6 - Globally fitting different datasets with shared parameters
 
-[![Tutorial 6](https://img.youtube.com/vi/z-0jcPca5No/0.jpg)](https://www.youtube.com/watch?v=z-0jcPca5No)
+[![Tutorial 7](https://img.youtube.com/vi/QfGnPxkpeA0/0.jpg)](https://youtu.be/watch?v=QfGnPxkpeA0)
 
 
 7. Tutorial 7 - Fitting different datasets to 2 equations with shared Parameters
