@@ -7,7 +7,7 @@ To help users with PyFolding we have produced:
 These show you how to install and then use PyFolding in conjunction with Jupyter Notebooks. The most powerful way of using these would be to watch them in conjunction with reading the Jupyter Notebooks. 
 
 #### Please Note
-Previously (and shown in the YouTube videos below) pyfolding downloaded with example Jupyter notebooks into a folder called notebooks. These no longer download with PyFolding.  Instead they have now been moved to a separate repository: https://github.com/quantumjot/PyFolding-Notebooks.  Please download them from this to use them.
+Previously (and shown in the YouTube videos below) pyfolding downloaded with example Jupyter notebooks into a folder called notebooks. These no longer download with PyFolding.  Instead they have now been moved to a separate repository: https://github.com/quantumjot/PyFolding-Notebooks.  Please download them here.
 
 ## PyFolding Tutorials
 
