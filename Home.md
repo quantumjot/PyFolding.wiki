@@ -1,7 +1,7 @@
 # Welcome to the PyFolding wiki
 
 To help users with PyFolding we have produced:
-1. a number of youtube tutorials (see below) & 
+1. a number of YouTube tutorials (see below) & 
 2. annotated Jupyter Notebooks (download from: https://github.com/quantumjot/PyFolding-Notebooks).
 
 These show you how to install and then use PyFolding in conjunction with Jupyter Notebooks. The most powerful way of using these would be to watch them in conjunction with reading the Jupyter Notebooks. 
